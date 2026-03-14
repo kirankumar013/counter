@@ -1,0 +1,9 @@
+import Counter from "./usestate";
+
+export default function App() {
+    return (
+        <div>
+            <Counter />
+        </div>
+    );
+}
